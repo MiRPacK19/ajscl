@@ -1,8 +1,8 @@
 {
     "id": 125948059,
     "name": "Isnt Adam never clea",
-    "author": "JustAnUnknown",
-    "creators": [],
+    "author": "IsntAdam",
+    "creators": ["JustAnUnknown"],
     "verifier": "IsntAdam",
     "verification": "https://www.youtube.com/watch?v=4SRIFWAtKPs",
     "percentToQualify": "100",
@@ -96,6 +96,12 @@
         {
             "user": "S1rnikgmd",
             "link": "https://youtu.be/L0VxgPS6rAU?si=01KwMrqcUwz5tWTy&t=21",
+            "hz": "CBF",
+            "percent": 100
+        },
+        {
+            "user": "evnado",
+            "link": "https://www.youtube.com/watch?v=KUD-NTatDbE",
             "hz": "CBF",
             "percent": 100
         }
