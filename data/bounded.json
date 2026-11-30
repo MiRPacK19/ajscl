@@ -4,64 +4,70 @@
     "author": "blightedcoconut",
     "creators": [],
     "verifier": "F1erzza",
-    "verification": "https://youtu.be/lMm9mC-RtQo?si=Ae_lF1pK0PF-V-0V",
+    "verification": "https://www.youtube.com/watch?v=lMm9mC-RtQo",
     "percentToQualify": "100",
     "handcam": "Not Required",
     "fps": "CBF",
     "records": [
         {
             "user": "GMDMIRROR",
-            "link": "https://www.tiktok.com/@gmdmirror/video/7583450144209751352?_r=1&_t=ZS-93IYB7wr9jV",
-            "percent": 100,
-            "hz": "CBF"
+            "link": "https://www.tiktok.com/@gmdmirror/video/7583450144209751352",
+            "hz": "CBF",
+            "percent": 100
         },
         {
             "user": "G1rcy",
-            "link": "https://www.youtube.com/watch?v=CrNgkVyHi0w",
-            "percent": 100,
-            "hz": "CBF"
+            "link": "https://youtu.be/CrNgkVyHi0w?si=UKZrIWYs1CP4SpA2&t=105",
+            "hz": "CBF",
+            "percent": 100
         },
         {
-           "user": "delgado_yeet_404",   
-           "link": "",     
-           "hz": "CBF",     
-           "percent": 100
+            "user": "delgado_yeet_404",
+            "link": "",
+            "hz": "CBF",
+            "percent": 100
         },
         {
-           "user": "shafikdabest",   
-           "link": "",     
-           "hz": "CBF",     
-           "percent": 100
+            "user": "shafikdabest",
+            "link": "",
+            "hz": "CBF",
+            "percent": 100
         },
         {
-           "user": "Xed",   
-           "link": "",     
-           "hz": "CBF",     
-           "percent": 100
+            "user": "Xed",
+            "link": "",
+            "hz": "CBF",
+            "percent": 100
         },
         {
-           "user": "AngoPR",
-           "link": "",
-           "percent": 100,
-           "hz": "CBF"
+            "user": "AngoPR",
+            "link": "",
+            "hz": "CBF",
+            "percent": 100
         },
         {
-           "user": "tFluffy",
-           "link": "https://cdn.discordapp.com/attachments/1482642581685928128/1540968026541920346/sam_rock_sky.mp4?ex=6a9dae0f&is=6a9c5c8f&hm=b2306e0de0ff6e18f783ecbdfc6ec77a9899ce3342b4569212e3f1fdc7ee8ce7&",
-           "hz": "CBF",
-           "percent": 100
+            "user": "tFluffy",
+            "link": "https://cdn.discordapp.com/attachments/1482642581685928128/1540968026541920346/sam_rock_sky.mp4?ex=6a9dae0f&is=6a9c5c8f&hm=b2306e0de0ff6e18f783ecbdfc6ec77a9899ce3342b4569212e3f1fdc7ee8ce7&",
+            "hz": "CBF",
+            "percent": 100
         },
         {
-           "user": "Aut0Plays",
-           "link": "https://www.youtube.com/watch?v=U1gIJaQG71M",
-           "hz": "CBF",
-           "percent": 100
+            "user": "Aut0Plays",
+            "link": "https://www.youtube.com/watch?v=U1gIJaQG71M",
+            "hz": "CBF",
+            "percent": 100
         },
         {
-           "user": "JustAnUnknown",
-           "link": "https://youtu.be/Ux0axeh3KyM?si=b3_obxE-qr9M4RRF&t=59",
-           "hz": "CBF",
-           "percent": 100
+            "user": "JustAnUnknown",
+            "link": "https://youtu.be/Ux0axeh3KyM?si=b3_obxE-qr9M4RRF&t=59",
+            "hz": "CBF",
+            "percent": 100
+        },
+        {
+            "user": "evnado",
+            "link": "https://www.youtube.com/watch?v=-RvE63CrP10",
+            "hz": "CBF",
+            "percent": 100
         }
     ]
 }
