@@ -4,7 +4,7 @@
     "author": "WAT3RM3LON",
     "creators": [],
     "verifier": "F1erzza",
-    "verification": "https://youtu.be/FXfqUaOFxCg?si=nRZZ0_0gJJ5Q1u37",
+    "verification": "https://www.youtube.com/watch?v=FXfqUaOFxCg",
     "percentToQualify": "100",
     "handcam": "Not Required",
     "fps": "CBF",
@@ -12,38 +12,44 @@
         {
             "user": "G1rcy",
             "link": "https://www.youtube.com/watch?v=CrNgkVyHi0w",
-            "percent": 100,
-            "hz": "CBF"
+            "hz": "CBF",
+            "percent": 100
         },
         {
-           "user": "JustAnUnknown",   
-           "link": "",     
-           "hz": "CBF",     
-           "percent": 100
+            "user": "JustAnUnknown",
+            "link": "",
+            "hz": "CBF",
+            "percent": 100
         },
         {
-           "user": "delgado_yeet_404",   
-           "link": "",     
-           "hz": "CBF",     
-           "percent": 100
+            "user": "delgado_yeet_404",
+            "link": "",
+            "hz": "CBF",
+            "percent": 100
         },
         {
-           "user": "shafikdabest",   
-           "link": "",     
-           "hz": "CBF",     
-           "percent": 100
+            "user": "shafikdabest",
+            "link": "",
+            "hz": "CBF",
+            "percent": 100
         },
         {
-           "user": "Lololowka",   
-           "link": "",     
-           "hz": "CBF",     
-           "percent": 100
+            "user": "Lololowka",
+            "link": "",
+            "hz": "CBF",
+            "percent": 100
         },
         {
-           "user": "Aut0Plays",   
-           "link": "",     
-           "hz": "CBF",     
-           "percent": 100
+            "user": "Aut0Plays",
+            "link": "https://www.youtube.com/watch?v=oKyHLpLQqbA",
+            "hz": "CBF",
+            "percent": 100
+        },
+        {
+            "user": "evnado",
+            "link": "https://www.youtube.com/watch?v=whrCV5_Dr-g",
+            "hz": "CBF",
+            "percent": 100
         }
     ]
 }
