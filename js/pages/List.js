@@ -107,19 +107,19 @@ export default {
                     </template>
                     <h3>Submission Requirements</h3>
                     <p>
-                        Almost all the difficulty of the level must come from the spam part - However, you're allowed to put a timing/frame perfect at the end or beginning.
+                        Almost all the difficulty of the level must come from the spam part. However, you're allowed to put a timing/frame perfect at the end or beginning. You <span style="color: red;">CANNOT</span> put an entire gameplay before or after the spam (Example: Goober Madness)
                     </p>
                     <p>
                         A maximum of 2 inputs is allowed.
                     </p>
                     <p>
-                        All original verifications and completions must be done using alterjitter. See all alterjitter methods in #altjitter-methods in our discord server. (This means Command Prompt and some other very high cps levels like Spam Deity are not allowed)
+                        All original verifications and completions must be done using alter-jitter. See all alter-jitter methods in #altjitter-methods in our discord server. (This means Command Prompt and some other very high cps levels like Spam Deity, which were done on Alternating are not allowed)
                     </p>
                     <p>
                         The lowest respawn time is 0.5 seconds. (Turn on Enable Fast Reset in game settings)
                     </p>
                     <p>
-                        All records and verifications must be done on uncapped devices. Check <a href="https://clickspeedtester.com/keyboard-latency-test/" target="_blank">this</a> website and try to get the shortest keypress possible - Uncapped devices have a debounce delay of 10ms and less.
+                        All records and verifications must be done on uncapped devices. Check <a href="https://clickspeedtester.com/keyboard-latency-test/" style="color: blue;" target="_blank">this</a> website and try to get the shortest keypress possible (Uncapped devices have a debounce delay of 10ms and less).
                     </p>
                     <p>
                         All levels must be beaten on their listed FPS. Physics bypass can only be used for framerates 240 and under. For 2.1 levels, any fps in range 59-360 is allowed. 240/360 levels are allowed to be beaten with CBF. CBF is its own framerate.
