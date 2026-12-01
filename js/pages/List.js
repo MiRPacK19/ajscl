@@ -128,7 +128,7 @@ export default {
                         Handcam is required for completions/verifications for top 20 levels and ALL stamina levels to prevent hand swapping.
                     </p>
                     <p>
-                        Hand swapping is <span style="color: red;">NOT</span> allowed. It means quickly switching your right arm jitter to the left arm (MOSTLY in UFO stamina levels). The purpose is to test how long your one arm can last, not just switching the arm jittering.
+                        Hand swapping is <span style="color: red;">NOT</span> allowed. It means quickly switching your right arm jitter to the left arm in the middle of the level (MOSTLY in UFO stamina levels). Basically for example, around 60% of the level, your right arm gets tired of jittering for too long, so you quickly switch to jittering your left arm. The purpose is to test how long your one arm can last, not just switching it.
                     </p>
                     <p>
                         Rebinding is allowed as long as its 1 or 2 keys.
