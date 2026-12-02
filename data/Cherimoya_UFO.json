@@ -1,91 +1,91 @@
 {
     "id": 94660375,
-    "name": "Cherimoya UFO",
+    "name": "cherimoya ufo",
     "author": "JeDoesStuff",
     "creators": [],
     "verifier": "JeDoesStuff",
-    "verification": "https://youtu.be/oaitZs_3TdM?si=CFIKdYLYbC1Df_3t",
+    "verification": "https://www.youtube.com/watch?v=oaitZs_3TdM",
     "percentToQualify": "100",
     "handcam": "Not Required",
     "fps": "240/360/CBF",
     "records": [
         {
             "user": "IsntAdam",
-            "link": "",
-            "percent": 100,
-            "hz": "CBF"
+            "link": "https://www.youtube.com/watch?v=Y8dJ96UONB0",
+            "hz": "CBF",
+            "percent": 100
         },
         {
             "user": "loooookkk",
-            "link": "",
-            "percent": 100,
-            "hz": "CBF"
+            "link": "https://youtu.be/XjdbWTawIdg?si=FphmFiedUFNuXSzH&t=44",
+            "hz": "CBF",
+            "percent": 100
         },
         {
             "user": "LucaGMD",
             "link": "",
-            "percent": 100,
-            "hz": "CBF"
+            "hz": "CBF",
+            "percent": 100
         },
         {
             "user": "GMDMIRROR",
             "link": "",
-            "percent": 100,
-            "hz": "CBF"
+            "hz": "CBF",
+            "percent": 100
         },
         {
             "user": "Frozix",
             "link": "",
-            "percent": 100,
-            "hz": "CBF"
+            "hz": "CBF",
+            "percent": 100
         },
         {
             "user": "F1erzza",
             "link": "",
-            "percent": 100,
-            "hz": "CBF"
+            "hz": "CBF",
+            "percent": 100
         },
         {
             "user": "rogi",
             "link": "",
-            "percent": 100,
-            "hz": "CBF"
+            "hz": "CBF",
+            "percent": 100
         },
         {
             "user": "LightningGD",
             "link": "",
-            "percent": 100,
-            "hz": "CBF"
+            "hz": "CBF",
+            "percent": 100
         },
         {
             "user": "2OO3",
             "link": "",
-            "percent": 100,
-            "hz": "CBF"
+            "hz": "CBF",
+            "percent": 100
         },
         {
             "user": "helomomy",
             "link": "",
-            "percent": 100,
-            "hz": "CBF"
+            "hz": "CBF",
+            "percent": 100
         },
         {
             "user": "Xed",
             "link": "https://media.discordapp.net/attachments/1482642581685928128/1483109202284122264/IMG_4905.mov?ex=69b96494&is=69b81314&hm=72d23eab3745452c836ca404a000b0573253547e1cfffe06a648f15655b83549&",
-            "percent": 100,
-            "hz": "CBF"
+            "hz": "CBF",
+            "percent": 100
         },
         {
             "user": "JustAnUnknown",
             "link": "https://youtu.be/LNBKjGze11s",
-            "percent": 100,
-            "hz": "CBF"
+            "hz": "CBF",
+            "percent": 100
         },
         {
-           "user": "Liknod",   
-           "link": "",     
-           "hz": "CBF",     
-           "percent": 100
+            "user": "Liknod",
+            "link": "",
+            "hz": "CBF",
+            "percent": 100
         },
         {
             "user": "pixelfactorial",
