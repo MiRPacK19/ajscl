@@ -113,6 +113,9 @@ export default {
                         A maximum of 2 inputs is allowed.
                     </p>
                     <p>
+                        Rebinding is allowed as long as its 1 or 2 keys.
+                    </p>
+                    <p>
                         All original verifications and completions must be done using alter-jitter. See all alter-jitter methods in #altjitter-methods in our discord server. (This means Command Prompt and some other very high cps levels like Spam Deity, which were done on Alternating are not allowed)
                     </p>
                     <p>
@@ -129,9 +132,6 @@ export default {
                     </p>
                     <p>
                         Hand swapping is <span style="color: red;">NOT</span> allowed. It means quickly switching your right arm jitter to the left arm in the middle of the level (MOSTLY in UFO stamina levels). Basically for example, around 60% of the level, your right arm gets tired of jittering for too long, so you quickly switch to jittering your left arm. The purpose is to test how long your one arm can last, not just switching it.
-                    </p>
-                    <p>
-                        Rebinding is allowed as long as its 1 or 2 keys.
                     </p>
                     <p>
                         There is no time limit for levels.
