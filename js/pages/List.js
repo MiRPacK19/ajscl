@@ -119,13 +119,13 @@ export default {
                         The lowest respawn time is 0.5 seconds. (Turn on Enable Fast Reset in game settings)
                     </p>
                     <p>
-                        All records and verifications must be done on uncapped devices. Check <a href="https://clickspeedtester.com/keyboard-latency-test/" style="color: blue;" target="_blank">this</a> website and try to get the shortest keypress possible (Uncapped devices have a debounce delay of 10ms and less).
+                        All records and verifications must be done on uncapped devices. Check <a href="https://clickspeedtester.com/keyboard-latency-test/" style="color: #00c8ff;" target="_blank">this</a> website and try to get the shortest keypress possible (Uncapped devices have a debounce delay of 10ms and less).
                     </p>
                     <p>
                         All levels must be beaten on their listed FPS. Physics bypass can only be used for framerates 240 and under. For 2.1 levels, any fps in range 59-360 is allowed. 240/360 levels are allowed to be beaten with CBF. CBF is its own framerate.
                     </p>
                     <p>
-                        Handcam is required for completions/verifications for top 20 levels and ALL stamina levels to prevent hand swapping.
+                        Handcam is required for completions/verifications for top 20 levels including ALL UFO stamina levels to prevent hand swapping.
                     </p>
                     <p>
                         Hand swapping is <span style="color: red;">NOT</span> allowed. It means quickly switching your right arm jitter to the left arm in the middle of the level (MOSTLY in UFO stamina levels). Basically for example, around 60% of the level, your right arm gets tired of jittering for too long, so you quickly switch to jittering your left arm. The purpose is to test how long your one arm can last, not just switching it.
