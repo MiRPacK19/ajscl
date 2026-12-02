@@ -107,7 +107,7 @@ export default {
                     </template>
                     <h3>Submission Requirements</h3>
                     <p>
-                        Almost all the difficulty of the level must come from the spam part. However, you're allowed to put a timing/frame perfect at the end or beginning. You <span style="color: red;">CANNOT</span> put an entire gameplay before or after the spam (Example: Goober Madness)
+                        Almost all the difficulty of the level must come from the spam part. However, you're allowed to put a timing/frame perfect at the end or beginning. You <span style="color: red;">CANNOT</span> put an entire gameplay before or after the spam (Example: Goober Madness, it's Goober Pepino then the entire level of Stereo Madness)
                     </p>
                     <p>
                         A maximum of 2 inputs is allowed.
