@@ -1,13 +1,19 @@
 {
     "id": 146905495,
-    "name": "Pink Anchovies",
-    "author": "color1683",
-    "creators": [],
+    "name": "pink anchovies",
+    "author": "rogipie",
+    "creators": ["color1683"],
     "verifier": "rogi",
-    "verification": "https://youtu.be/pGCh8GmbE2M",
+    "verification": "https://www.youtube.com/watch?v=pGCh8GmbE2M",
     "percentToQualify": "100",
     "handcam": "Required",
     "fps": "60",
     "records": [
+        {
+            "user": "LightningGD",
+            "link": "https://discord.com/channels/1268386437116465205/1268386862079283222/1580505097216069712",
+            "hz": "60",
+            "percent": 100
+        }
     ]
 }
