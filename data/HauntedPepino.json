@@ -4,10 +4,16 @@
     "author": "squeeggd",
     "creators": [],
     "verifier": "Lololowka",
-    "verification": "https://youtu.be/I3aUyeSe77k",
+    "verification": "https://www.youtube.com/watch?v=I3aUyeSe77k",
     "percentToQualify": "100",
     "handcam": "Required",
     "fps": "CBF",
     "records": [
+        {
+            "user": "LightningGD",
+            "link": "https://discord.com/channels/1482610459302559838/1482642581685928128/1580506864548974622",
+            "hz": "CBF",
+            "percent": 100
+        }
     ]
 }
