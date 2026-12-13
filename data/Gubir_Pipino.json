@@ -1,6 +1,6 @@
 {
     "id": 115502765,
-    "name": "Goober Pepino",
+    "name": "goober pepino",
     "author": "JeDoesStuff",
     "creators": [],
     "verifier": "JeDoesStuff",
@@ -101,15 +101,21 @@
         },
         {
             "user": "ArturSPAM24",
-            "link": "https://cdn.discordapp.com/attachments/1482642581685928128/1580031591701422211/20261208_210620.mp4?ex=6b1aa757&is=6b1955d7&hm=017a393ca560831e89a15b692bca1f6b93fb03fe0636f9f3d264777c1d029b66&",
+            "link": "https://discord.com/channels/1268386437116465205/1268386862079283222/1580018161019916290",
             "hz": "CBF",
             "percent": 100
         },
-         {
-           "user": "CoffeeChips",
-           "link": "",
-           "hz": "CBF",
-           "percent": 100
+        {
+            "user": "CoffeeChips",
+            "link": "https://youtu.be/KNjDYSzZTk8?si=EvQLc-Dsinv92KKL&t=201",
+            "hz": "CBF",
+            "percent": 100
+        },
+        {
+            "user": "consstel",
+            "link": "https://www.youtube.com/watch?v=-Aw6q_luTBo",
+            "hz": "CBF",
+            "percent": 100
         }
     ]
 }
