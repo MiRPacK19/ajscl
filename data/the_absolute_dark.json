@@ -12,20 +12,20 @@
         {
             "user": "F1erzza",
             "link": "https://youtu.be/IU7K05RB79s",
-            "percent": 100,
-            "hz": "CBF"
+            "hz": "CBF",
+            "percent": 100
         },
         {
             "user": "JustAnUnknown",
             "link": "https://discord.com/channels/1482610459302559838/1497675825921654934/1497675825921654934",
-            "percent": 100,
-            "hz": "CBF"
+            "hz": "CBF",
+            "percent": 100
         },
         {
             "user": "G1rcy",
             "link": "https://www.youtube.com/watch?v=CrNgkVyHi0w",
-            "percent": 100,
-            "hz": "CBF"
+            "hz": "CBF",
+            "percent": 100
         },
         {
             "user": "delgado_yeet_404",
@@ -48,6 +48,12 @@
         {
             "user": "Lololowka",
             "link": "https://youtu.be/tRxyV0Scxqs?si=n2Yvya9qjBuBN1q1&t=72",
+            "hz": "CBF",
+            "percent": 100
+        },
+        {
+            "user": "AngoPR",
+            "link": "https://www.youtube.com/watch?v=rrZvVmZlmtc",
             "hz": "CBF",
             "percent": 100
         }
