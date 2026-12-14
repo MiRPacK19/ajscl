@@ -4,10 +4,16 @@
     "author": "lexipwastaken",
     "creators": [],
     "verifier": "Lololowka",
-    "verification": "https://youtu.be/ZeQTQRXJMic",
+    "verification": "https://www.youtube.com/watch?v=ZeQTQRXJMic",
     "percentToQualify": "100",
     "handcam": "Not Required",
     "fps": "60",
     "records": [
+        {
+            "user": "gofman",
+            "link": "https://youtu.be/Xso3ZVpsuA0?si=NWx01eUeM-XXG3Kn&t=100",
+            "hz": "60",
+            "percent": 100
+        }
     ]
 }
