@@ -10,34 +10,34 @@
     "fps": "CBF",
     "records": [
         {
-           "user": "G1rcy",
-           "link": "https://youtu.be/VrYLvwPLEqg?si=wsq7Dbx_4yCPK8aY&t=52",
-           "hz": "CBF",
-           "percent": 100
+            "user": "G1rcy",
+            "link": "https://youtu.be/VrYLvwPLEqg?si=wsq7Dbx_4yCPK8aY&t=52",
+            "hz": "CBF",
+            "percent": 100
         },
         {
-           "user": "Aut0Plays",
-           "link": "https://www.youtube.com/watch?v=Hmt7HqDa-Oo",
-           "hz": "CBF",
-           "percent": 100
+            "user": "Aut0Plays",
+            "link": "https://www.youtube.com/watch?v=Hmt7HqDa-Oo",
+            "hz": "CBF",
+            "percent": 100
         },
         {
-           "user": "tFluffy",
-           "link": "https://discord.com/channels/1482610459302559838/1482642581685928128/1550366161122754620",
-           "hz": "CBF",
-           "percent": 100
+            "user": "tFluffy",
+            "link": "https://discord.com/channels/1482610459302559838/1482642581685928128/1550366161122754620",
+            "hz": "CBF",
+            "percent": 100
         },
         {
-           "user": "JustAnUnknown",
-           "link": "https://youtu.be/Ux0axeh3KyM?si=X-OAtj8YZUFVlTdU&t=279",
-           "hz": "CBF",
-           "percent": 100
+            "user": "JustAnUnknown",
+            "link": "https://youtu.be/Ux0axeh3KyM?si=X-OAtj8YZUFVlTdU&t=279",
+            "hz": "CBF",
+            "percent": 100
         },
         {
-           "user": "evnado",
-           "link": "https://www.youtube.com/watch?v=2ooc_6bmpvs",
-           "hz": "CBF",
-           "percent": 100
+            "user": "evnado",
+            "link": "https://www.youtube.com/watch?v=2ooc_6bmpvs",
+            "hz": "CBF",
+            "percent": 100
         }
     ]
 }
