@@ -2,9 +2,9 @@
     "id": 142249831,
     "name": "Crystal Skies",
     "author": "aelzfr",
-    "creators": ["aelzfr"],
+    "creators": [],
     "verifier": "JustAnUnknown",
-    "verification": "https://youtu.be/xZDSL48zu3I",
+    "verification": "https://www.youtube.com/watch?v=xZDSL48zu3I",
     "percentToQualify": "100",
     "handcam": "Required",
     "fps": "100",
@@ -12,8 +12,20 @@
         {
             "user": "Aerubos",
             "link": "https://discord.com/channels/1482610459302559838/1482642581685928128/1547313229900816525",
-            "percent": 100,
-            "hz": "100"
+            "hz": "100",
+            "percent": 100
+        },
+        {
+            "user": "CoffeeChips",
+            "link": "https://discord.com/channels/1268386437116465205/1268386862079283222/1581733270637387887",
+            "hz": "100",
+            "percent": 100
+        },
+        {
+            "user": "ivansex69",
+            "link": "https://www.youtube.com/watch?v=n_FROL0lyx8",
+            "hz": "100",
+            "percent": 100
         }
     ]
 }
