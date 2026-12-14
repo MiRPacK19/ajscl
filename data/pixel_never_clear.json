@@ -10,52 +10,58 @@
     "fps": "CBF",
     "records": [
         {
-           "user": "G1rcy",   
-           "link": "https://youtu.be/cPqYed6n5mw",     
-           "hz": "CBF",     
-           "percent": 100
+            "user": "G1rcy",
+            "link": "https://youtu.be/cPqYed6n5mw",
+            "hz": "CBF",
+            "percent": 100
         },
         {
-           "user": "Xed",   
-           "link": "",     
-           "hz": "CBF",     
-           "percent": 100
+            "user": "Xed",   
+            "link": "",     
+            "hz": "CBF",     
+            "percent": 100
         },
         {
-           "user": "AngoPR",   
-           "link": "https://www.youtube.com/watch?v=nuC2a-Ve9u8",     
-           "hz": "CBF",     
-           "percent": 100
+            "user": "AngoPR",   
+            "link": "https://www.youtube.com/watch?v=nuC2a-Ve9u8",     
+            "hz": "CBF",     
+            "percent": 100
         },
         {
-           "user": "Liknod",   
-           "link": "https://youtu.be/bOH9-xpr9vY?si=IOVJbmCXXxNkKptO",     
-           "hz": "CBF",     
-           "percent": 100
+            "user": "Liknod",   
+            "link": "https://youtu.be/bOH9-xpr9vY?si=IOVJbmCXXxNkKptO",     
+            "hz": "CBF",     
+            "percent": 100
         },
         {
-           "user": "delgado_yeet_404",   
-           "link": "",     
-           "hz": "CBF",     
-           "percent": 100
+            "user": "delgado_yeet_404",   
+            "link": "",     
+            "hz": "CBF",     
+            "percent": 100
         },
         {
-           "user": "shafikdabest",   
-           "link": "",     
-           "hz": "CBF",     
-           "percent": 100
+            "user": "shafikdabest",   
+            "link": "",     
+            "hz": "CBF",     
+            "percent": 100
         },
         {
-           "user": "grecha",   
-           "link": "",     
-           "hz": "CBF",     
-           "percent": 100
+            "user": "grecha",   
+            "link": "",     
+            "hz": "CBF",     
+            "percent": 100
         },
         {
-           "user": "Aut0Plays",   
-           "link": "",     
-           "hz": "CBF",     
-           "percent": 100
+            "user": "Aut0Plays",
+            "link": "https://www.youtube.com/watch?v=MGaoMTqR3JU",
+            "hz": "CBF",
+            "percent": 100
+        },
+        {
+            "user": "evnado",
+            "link": "https://www.youtube.com/watch?v=tdhIlSFpI5g",
+            "hz": "CBF",
+            "percent": 100
         }
     ]
 }
