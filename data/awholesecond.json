@@ -4,10 +4,16 @@
     "author": "Liknod",
     "creators": [],
     "verifier": "Lololowka",
-    "verification": "https://youtu.be/7PciVN5oqAw",
+    "verification": "https://www.youtube.com/watch?v=7PciVN5oqAw",
     "percentToQualify": "100",
     "handcam": "Not Required",
     "fps": "60",
     "records": [
+        {
+            "user": "gofman",
+            "link": "https://youtu.be/Xso3ZVpsuA0?si=5gE903H0Hf-jaBlW&t=30",
+            "hz": "60",
+            "percent": 100
+        }
     ]
 }
