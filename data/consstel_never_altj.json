@@ -64,9 +64,15 @@
             "percent": 100
         },
         {
+            "user": "evnado",
+            "link": "https://www.youtube.com/watch?v=QV5B8ERDlfQ",
+            "hz": "60",
+            "percent": 100
+        },
+        {
             "user": "vny8",
             "link": "",
-            "hz": "CBF",
+            "hz": "60",
             "percent": 100
         }
     ]
