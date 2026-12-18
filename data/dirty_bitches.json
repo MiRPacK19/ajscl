@@ -9,5 +9,11 @@
     "handcam": "Not Required",
     "fps": "93",
     "records": [
+        {
+            "user": "Bacon_wazu",
+            "link": "",
+            "hz": "93",
+            "percent": 100
+        }
     ]
 }
