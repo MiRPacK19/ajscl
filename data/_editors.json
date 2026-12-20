@@ -1,9 +1,8 @@
 [
     {
         "role": "owner",
-        "name": "MiRPacK19",
-        "link": "https://www.youtube.com/@mirpack19"
-    },
+        "name": "Liknod",
+        "link": "https://www.youtube.com/@lik-nod"
     {
         "role": "owner",
         "name": "F1erzza",
@@ -16,16 +15,6 @@
     },
     {
         "role": "owner",
-        "name": "Liknod",
-        "link": "https://www.youtube.com/@lik-nod"
-    },
-    {
-        "role": "admin",
-        "name": "rogipye",
-        "link": "https://www.youtube.com/@pyerogi"
-    },
-    {
-        "role": "admin",
         "name": "Aut0Plays",
         "link": "https://youtube.com/@aut0plays?si=kVCcPkctkRmoOma2"
     },
