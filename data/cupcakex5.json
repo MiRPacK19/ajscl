@@ -6,7 +6,7 @@
     "verifier": "pixelfactorial",
     "verification": "https://youtu.be/znBnvvd7cKE?si=-S--1znx3Ql8Y8eE",
     "percentToQualify": "100",
-    "handcam": "Not Required",
+    "handcam": "Required",
     "fps": "50",
     "records": [
     ]
