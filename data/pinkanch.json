@@ -9,11 +9,5 @@
     "handcam": "Required",
     "fps": "60",
     "records": [
-        {
-            "user": "LightningGD",
-            "link": "https://discord.com/channels/1268386437116465205/1268386862079283222/1580505097216069712",
-            "hz": "60",
-            "percent": 100
-        }
     ]
 }
