@@ -11,9 +11,15 @@
     "records": [
         {
             "user": "JustAnUnknown",
-            "link": "https://youtu.be/eumQI5UM4Eg?si=XyjtbzUmOC27YDI1",
-            "percent": 100,
-            "hz": "CBF"
+            "link": "https://www.youtube.com/watch?v=eumQI5UM4Eg",
+            "hz": "CBF",
+            "percent": 100
+        },
+        {
+            "user": "GMDMIRROR",
+            "link": "https://www.youtube.com/watch?v=kmlT3puXkkQ",
+            "hz": "CBF",
+            "percent": 100
         }
     ]
 }
