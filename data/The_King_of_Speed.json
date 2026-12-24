@@ -138,13 +138,19 @@
         {
             "user": "vny8",
             "link": "",
-            "hz": "CBF",
+            "hz": "102",
             "percent": 100
         },
          {
             "user": "ivansex69",
             "link": "",
-            "hz": "CBF",
+            "hz": "102",
+            "percent": 100
+        },
+        {
+            "user": "pixelfactorial",
+            "link": "https://discord.com/channels/1482610459302559838/1482642581685928128/1585751419112128582",
+            "hz": "102",
             "percent": 100
         }
     ]
