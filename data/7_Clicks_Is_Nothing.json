@@ -84,7 +84,13 @@
         {
             "user": "vny8",
             "link": "",
-            "hz": "CBF",
+            "hz": "108",
+            "percent": 100
+        },
+        {
+            "user": "pixelfactorial",
+            "link": "https://youtu.be/8V-fKRgl1O8",
+            "hz": "108",
             "percent": 100
         }
     ]
