@@ -1,0 +1,13 @@
+{
+    "id": "https://t.me/RSPAMC",
+    "name": "le torta",
+    "author": "pixelfactorial",
+    "creators": [],
+    "verifier": "pixelfactorial",
+    "verification": "https://youtu.be/NLviy39Q1A8?is=vBTUuotBsxsfVYVC",
+    "percentToQualify": "100",
+    "handcam": "Required",
+    "fps": "50",
+    "records": [
+    ]
+}
