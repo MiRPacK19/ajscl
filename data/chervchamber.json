@@ -9,5 +9,11 @@
     "handcam": "Not Required",
     "fps": "CBF",
     "records": [
+        {
+            "user": "JustAnUnknown",
+            "link": "https://youtu.be/UoldkBaK3C0",
+            "hz": "CBF",
+            "percent": 100
+        }
     ]
 }
