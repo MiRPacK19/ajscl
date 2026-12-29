@@ -9,5 +9,11 @@
     "handcam": "Not Required",
     "fps": "104",
     "records": [
+        {
+            "user": "JustAnUnknown",
+            "link": "https://youtu.be/W6YHiOYRFLk",
+            "hz": "104",
+            "percent": 100
+        }
     ]
 }
